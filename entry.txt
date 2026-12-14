@@ -1,0 +1,5 @@
+FILL-IN STUDIO FORMULA — every photographic decision locked; swap the product only.
+
+"[PRODUCT, MATERIAL/COLOR] | LIGHT: [softbox 45° camera-left + white bounce card right] | BACKGROUND: [seamless pure-white sweep] | SHADOW: [soft contact shadow under base] | ANGLE: [three-quarter front, product height] | LENS: [100mm macro, f/8, sharp throughout] | STYLE: [clean catalog, true color, 1:1, product fills 85% of frame] | NO: [props, hands, text, room reflections]"
+
+FILLED: "matte black wireless earbud case, soft-touch finish | softbox 45° camera-left + white bounce right | seamless pure-white sweep | soft contact shadow under base | three-quarter front, product height | 100mm macro, f/8 | clean catalog, true color, 1:1, fills 85% of frame | no props, hands, text"
